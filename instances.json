@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-29",
   "instances": [
     {
       "url": "https://safereddit.com",
@@ -8,10 +8,20 @@
       "description": "SFW only"
     },
     {
+      "url": "https://redlib.catsarch.com",
+      "country": "US",
+      "version": "v0.69.0"
+    },
+    {
       "url": "https://redlib.cow.rip",
       "country": "IN",
       "version": "v0.40.0",
       "cloudflare": true
+    },
+    {
+      "url": "https://redlib.privacy.deals",
+      "country": "true",
+      "version": "v0.69.0"
     },
     {
       "url": "https://redlib.nadeko.net",
