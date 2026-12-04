@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "instances": [
     {
       "url": "https://safereddit.com",
@@ -48,6 +48,11 @@
       "version": "v0.36.0",
       "cloudflare": true,
       "description": "Privacy-focused public instance protected by Anubis"
+    },
+    {
+      "url": "https://reddit.jeremyh.xyz",
+      "country": "US",
+      "version": "v0.31.0"
     },
     {
       "url": "https://redlib.zanity.net",

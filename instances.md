@@ -8,5 +8,6 @@
 |https://redlib.thepixora.com|WWW|v0.40.0|🇨🇦 CA|✅||
 |https://redlib.hbubli.cc|WWW|v0.36.0|🇩🇪 DE||redlib instance by hbubli.cc|
 |https://redlib.utilibre.org|WWW|v0.36.0|🇩🇪 DE|✅|Privacy-focused public instance protected by Anubis|
+|https://reddit.jeremyh.xyz|WWW|v0.31.0|🇺🇸 US|||
 |https://redlib.zanity.net|WWW|v0.36.0|🇺🇸 US|||
 |http://red.lpoaj7z2zkajuhgnlltpeqh3zyq7wk2iyeggqaduhgxhyajtdt2j7wad.onion|Tor|v0.35.1|🇩🇪 DE||Onion of red.artemislena.eu|
