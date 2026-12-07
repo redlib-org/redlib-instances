@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "instances": [
     {
       "url": "https://safereddit.com",
@@ -11,6 +11,12 @@
       "url": "https://redlib.catsarch.com",
       "country": "US",
       "version": "v0.69.0"
+    },
+    {
+      "url": "https://redlib.r4fo.com",
+      "country": "DE",
+      "version": "v2026.1123.1",
+      "cloudflare": true
     },
     {
       "url": "https://redlib.cow.rip",
@@ -53,11 +59,6 @@
       "url": "https://reddit.jeremyh.xyz",
       "country": "US",
       "version": "v0.31.0"
-    },
-    {
-      "url": "https://redlib.zanity.net",
-      "country": "US",
-      "version": "v0.36.0"
     },
     {
       "onion": "http://red.lpoaj7z2zkajuhgnlltpeqh3zyq7wk2iyeggqaduhgxhyajtdt2j7wad.onion",
