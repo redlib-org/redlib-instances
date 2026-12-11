@@ -11,4 +11,5 @@
 |https://redlib.hbubli.cc|WWW|v0.36.0|🇩🇪 DE||redlib instance by hbubli.cc|
 |https://redlib.utilibre.org|WWW|v0.36.0|🇩🇪 DE|✅|Privacy-focused public instance protected by Anubis|
 |https://reddit.jeremyh.xyz|WWW|v0.31.0|🇺🇸 US|||
+|https://redlib.sudobaka.dev|WWW|v2026.1123.1|🇮🇳 IN||https://sudobaka.dev|
 |http://red.lpoaj7z2zkajuhgnlltpeqh3zyq7wk2iyeggqaduhgxhyajtdt2j7wad.onion|Tor|v0.35.1|🇩🇪 DE||Onion of red.artemislena.eu|
