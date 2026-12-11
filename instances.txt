@@ -88,3 +88,4 @@ https://redlib.utilibre.org,DE,true,"Privacy-focused public instance protected b
 https://reddit.jeremyh.xyz,US,false,""
 http://4grgoqziirjiiroslbufokcjkmoqxp5g4uz3lzckke5hpuclyin6zsyd.onion,US,false,""
 https://redlib.zanity.net,US,false,""
+https://redlib.sudobaka.dev,IN,false,"https://sudobaka.dev"

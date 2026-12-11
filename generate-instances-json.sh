@@ -480,6 +480,20 @@ create_instance_entry ()
     version="$(<<<"${res}" sed -nE 's/.*\s+id="version">(v([0-9]+\.){2}[0-9]+).*$/\1/p')"
     if [[ -z "${version}" ]]
     then
+        # Some forks (e.g. Nachtalb/redlib) don't emit id="version">vX.Y.Z.
+        # Their footer instead links the version to the release tag, e.g.
+        # <a id="source" href="https://github.com/Nachtalb/redlib/releases/tag/2026.1123.1" ...>2026.1123.1</a>
+        # Extract that tag and normalise it to vX.Y.Z, as required by
+        # instances-schema.json (same form already used for
+        # redlib.r4fo.com in instances.json).
+        version="$(<<<"${res}" sed -nE 's|.*id="source" href="[^"]*/releases/tag/([^"/<]+)".*|\1|p' | head -n 1)"
+        if [[ -n "${version}" && "${version}" != v* ]]
+        then
+            version="v${version}"
+        fi
+    fi
+    if [[ -z "${version}" ]]
+    then
         return 4
     fi
 
