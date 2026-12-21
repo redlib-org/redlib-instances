@@ -1,6 +1,11 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "instances": [
+    {
+      "url": "https://redlib.catsarch.com",
+      "country": "US",
+      "version": "v0.69.0"
+    },
     {
       "url": "https://redlib.r4fo.com",
       "country": "DE",
@@ -20,13 +25,12 @@
       "description": "I don't like reddit."
     },
     {
-      "url": "https://redlib.reallyaweso.me",
+      "url": "https://redlib.privadency.com",
       "country": "DE",
-      "version": "v0.69.0",
-      "description": "A reallyaweso.me redlib instance!"
+      "version": "v0.40.0"
     },
     {
-      "url": "https://redlib.privadency.com",
+      "url": "https://redlib.tiekoetter.com",
       "country": "DE",
       "version": "v0.40.0"
     },
