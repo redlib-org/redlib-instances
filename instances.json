@@ -1,11 +1,6 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "instances": [
-    {
-      "url": "https://redlib.catsarch.com",
-      "country": "US",
-      "version": "v0.69.0"
-    },
     {
       "url": "https://redlib.r4fo.com",
       "country": "DE",
