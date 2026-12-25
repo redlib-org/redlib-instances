@@ -1,10 +1,9 @@
 |URL|Network|Version|Location|Behind Cloudflare?|Comment|
 |-|-|-|-|-|-|
-|https://redlib.r4fo.com|WWW|v2026.1210.1|🇩🇪 DE|✅||
+|https://redlib.catsarch.com|WWW|v0.69.0|🇺🇸 US|||
 |https://redlib.cow.rip|WWW|v0.69.0|🇮🇳 IN|✅||
 |https://redlib.nadeko.net|WWW|v0.40.0|🇨🇱 CL||I don't like reddit.|
 |https://redlib.privadency.com|WWW|v0.40.0|🇩🇪 DE|||
-|https://redlib.tiekoetter.com|WWW|v0.40.0|🇩🇪 DE|||
 |https://redlib.hbubli.cc|WWW|v0.36.0|🇩🇪 DE||redlib instance by hbubli.cc|
 |https://redlib.utilibre.org|WWW|v0.36.0|🇩🇪 DE|✅|Privacy-focused public instance protected by Anubis|
 |http://red.lpoaj7z2zkajuhgnlltpeqh3zyq7wk2iyeggqaduhgxhyajtdt2j7wad.onion|Tor|v0.35.1|🇩🇪 DE||Onion of red.artemislena.eu|

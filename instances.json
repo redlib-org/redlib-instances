@@ -1,11 +1,10 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "instances": [
     {
-      "url": "https://redlib.r4fo.com",
-      "country": "DE",
-      "version": "v2026.1210.1",
-      "cloudflare": true
+      "url": "https://redlib.catsarch.com",
+      "country": "US",
+      "version": "v0.69.0"
     },
     {
       "url": "https://redlib.cow.rip",
@@ -21,11 +20,6 @@
     },
     {
       "url": "https://redlib.privadency.com",
-      "country": "DE",
-      "version": "v0.40.0"
-    },
-    {
-      "url": "https://redlib.tiekoetter.com",
       "country": "DE",
       "version": "v0.40.0"
     },
