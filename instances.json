@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-29",
   "instances": [
     {
       "url": "https://redlib.catsarch.com",
@@ -26,6 +26,11 @@
     },
     {
       "url": "https://redlib.privadency.com",
+      "country": "DE",
+      "version": "v0.40.0"
+    },
+    {
+      "url": "https://redlib.tiekoetter.com",
       "country": "DE",
       "version": "v0.40.0"
     },
